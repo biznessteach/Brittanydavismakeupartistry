@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Red-Carpet Glam",
+    "duration": "60\u201375 min",
+    "price": 95,
+    "description": "Skin-like, flawless finish with lashes. Color-corrected, not cakey."
+  },
+  {
+    "name": "Soft Natural",
+    "duration": "45\u201360 min",
+    "price": 75,
+    "description": "Light coverage, soft glow. Great for day events & headshots."
+  },
+  {
+    "name": "Bridal Preview",
+    "duration": "90\u2013120 min",
+    "price": 150,
+    "description": "Trial session to perfect your day-of look."
+  },
+  {
+    "name": "Bridal Day-Of",
+    "duration": "120 min",
+    "price": 220,
+    "description": "Long-wear, photo-ready. On-location available."
+  },
+  {
+    "name": "1:1 Lesson",
+    "duration": "90 min",
+    "price": 130,
+    "description": "Hands-on lesson tailored to your skin & routine."
+  }
+]
